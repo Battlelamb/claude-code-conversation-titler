@@ -84,6 +84,17 @@ Give 5-8 comma-separated lowercase kebab tags: date + entities (tool, server/IP,
 ### 6. Present the results
 Lead with the **recommended** title in a fenced code block (so it is one-click copy-ready). Then show the full title variants as a clearly labeled, copy-ready list grouped by category, followed by the description and the tags. End with a one-line note: copy the variant you like and set it as the conversation title using your client's rename/title option. Do not run or emit any command to apply the title, and do not edit any file.
 
+## Folder and file names
+
+When asked to name a folder or file ("name this folder", "/titlewise folder <path>"), skip the conversation workflow and the preference questions:
+
+1. Read only the folder's `README.md` and its top-level listing. Never open secret files, `.env` files or keys.
+2. Write 3 to 5 candidates in the shape `YYYY-MM-DD_topic` (or `<task-id>_topic` when a task id exists): lowercase, dashes, ASCII letters only, short but no fixed word or character limit. Say what the thing is, never its rules (retention, mode and tags belong in the README front matter, not in the name).
+3. Mark one candidate as recommended: the clearest one for someone scanning a folder list.
+4. Show the candidates, the recommendation and, when the README lacks them, suggested front-matter lines (`retention:`, `mode:`, `owner:`, `tags:`).
+
+Suggestion only: never rename, move or edit anything.
+
 ## Generic example (illustrative only)
 
 For a session that fixed a payment timeout bug:

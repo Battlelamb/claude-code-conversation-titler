@@ -3,6 +3,14 @@
 All notable changes to **titlewise** are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/) and [Semantic Versioning](https://semver.org/).
 
+## [1.2.0] - 2026-12-11
+
+### Added
+- **Folder and file names.** Ask "name this folder" or `/titlewise folder <path>` and titlewise reads only that folder's README and top-level listing, then suggests 3 to 5 names in the shape `YYYY-MM-DD_topic`, marks one as recommended, and offers README front-matter lines. It never opens secret files and never renames anything.
+
+### Fixed
+- `plugin.json` now carries the same version as the marketplace entry (it still said 1.1.1).
+
 ## [1.1.2] - 2026-07-09
 
 ### Fixed
